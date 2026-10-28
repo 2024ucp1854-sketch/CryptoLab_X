@@ -399,10 +399,11 @@ def main():
     # The third sample is generated using .NET on Linux.
     # It is NOT a Windows CNG sample.
     filenames = [
-        "linux_urandom.bin",
-        "openssl_random.bin",
-        "dotnet_linux_random.bin",
-    ]
+    "linux_urandom.bin",
+    "openssl_random.bin",
+    "dotnet_linux_random.bin",
+    "windows_random.bin",
+]
 
     for filename in filenames:
         analyze_file(filename, report)

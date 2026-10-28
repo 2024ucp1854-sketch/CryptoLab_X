@@ -118,3 +118,9 @@ Runs-test z-score: -1.2055
 Interpretation: No significant deviation at the 5% level.
 
 NOTE: These tests do not prove cryptographic security.
+
+=================================================================
+RANDOM DATA ANALYSIS: windows_random.bin
+=================================================================
+File size: 0 bytes
+Cannot analyze an empty file.
