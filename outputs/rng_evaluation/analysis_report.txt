@@ -1,0 +1,120 @@
+=================================================================
+CRYPTOGRAPHIC RANDOM NUMBER GENERATOR ANALYSIS
+=================================================================
+
+=================================================================
+RANDOM DATA ANALYSIS: linux_urandom.bin
+=================================================================
+File size: 1,048,576 bytes
+
+1. BYTE-FREQUENCY DISTRIBUTION
+Distinct byte values: 256
+Expected frequency per value: 4096.00
+Minimum observed frequency: 3931
+Maximum observed frequency: 4281
+Chi-square statistic: 223.4502
+Approximate critical value: 293.25
+Interpretation: Does not reject uniformity at the 5% level.
+
+2. BIT DISTRIBUTION / MONOBIT TEST
+Total bits: 8,388,608
+Zero bits: 4,192,761
+One bits: 4,195,847
+Percentage of ones: 50.0184%
+Monobit z-score: 1.0655
+Interpretation: Bit balance is acceptable at 5%.
+
+3. REPEATED PATTERNS
+Adjacent identical-byte pairs: 4061
+Repeated four-byte block occurrences: 11
+Interpretation: Some repetitions are expected by chance.
+
+4. SERIAL CORRELATION
+Lag-1 correlation: 0.000337
+Interpretation: Values near zero indicate little linear correlation between consecutive byte values.
+
+5. RUNS TEST
+Number of runs: 4195619
+Expected runs: 4194304.43
+Runs-test z-score: 0.9078
+Interpretation: No significant deviation at the 5% level.
+
+NOTE: These tests do not prove cryptographic security.
+
+=================================================================
+RANDOM DATA ANALYSIS: openssl_random.bin
+=================================================================
+File size: 1,048,576 bytes
+
+1. BYTE-FREQUENCY DISTRIBUTION
+Distinct byte values: 256
+Expected frequency per value: 4096.00
+Minimum observed frequency: 3947
+Maximum observed frequency: 4253
+Chi-square statistic: 216.7812
+Approximate critical value: 293.25
+Interpretation: Does not reject uniformity at the 5% level.
+
+2. BIT DISTRIBUTION / MONOBIT TEST
+Total bits: 8,388,608
+Zero bits: 4,194,994
+One bits: 4,193,614
+Percentage of ones: 49.9918%
+Monobit z-score: -0.4765
+Interpretation: Bit balance is acceptable at 5%.
+
+3. REPEATED PATTERNS
+Adjacent identical-byte pairs: 4181
+Repeated four-byte block occurrences: 11
+Interpretation: Some repetitions are expected by chance.
+
+4. SERIAL CORRELATION
+Lag-1 correlation: 0.000453
+Interpretation: Values near zero indicate little linear correlation between consecutive byte values.
+
+5. RUNS TEST
+Number of runs: 4196860
+Expected runs: 4194304.89
+Runs-test z-score: 1.7644
+Interpretation: No significant deviation at the 5% level.
+
+NOTE: These tests do not prove cryptographic security.
+
+=================================================================
+RANDOM DATA ANALYSIS: dotnet_linux_random.bin
+=================================================================
+File size: 1,048,576 bytes
+
+1. BYTE-FREQUENCY DISTRIBUTION
+Distinct byte values: 256
+Expected frequency per value: 4096.00
+Minimum observed frequency: 3913
+Maximum observed frequency: 4276
+Chi-square statistic: 266.3799
+Approximate critical value: 293.25
+Interpretation: Does not reject uniformity at the 5% level.
+
+2. BIT DISTRIBUTION / MONOBIT TEST
+Total bits: 8,388,608
+Zero bits: 4,195,400
+One bits: 4,193,208
+Percentage of ones: 49.9869%
+Monobit z-score: -0.7568
+Interpretation: Bit balance is acceptable at 5%.
+
+3. REPEATED PATTERNS
+Adjacent identical-byte pairs: 4132
+Repeated four-byte block occurrences: 2
+Interpretation: Some repetitions are expected by chance.
+
+4. SERIAL CORRELATION
+Lag-1 correlation: 0.000435
+Interpretation: Values near zero indicate little linear correlation between consecutive byte values.
+
+5. RUNS TEST
+Number of runs: 4192559
+Expected runs: 4194304.71
+Runs-test z-score: -1.2055
+Interpretation: No significant deviation at the 5% level.
+
+NOTE: These tests do not prove cryptographic security.
