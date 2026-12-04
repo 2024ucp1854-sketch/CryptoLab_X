@@ -149,13 +149,13 @@ Through these experiments, the following concepts are explored:
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/your-repository-name.git
+   git clone https://github.com/2024ucp1854-sketch/CryptoLab_X.git
    ```
 
 2. Navigate to the repository:
 
    ```bash
-   cd your-repository-name
+   cd CryptoLab_X
    ```
 
 3. Open the required assignment folder.
