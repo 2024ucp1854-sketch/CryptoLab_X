@@ -1,9 +1,5 @@
 # 🔐 Cryptography Lab
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Subject-Cryptography-blue?style=for-the-badge](https://img.shields.io/badge/Subject-Cryptography-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-Python%20%7C%20C%20%7C%20C++-yellow?style=for-the-badge](https://img.shields.io/badge/Language-Python%20%7C%20C%20%7C%20C++-yellow?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Academic%20Project-success?style=for-the-badge](https://img.shields.io/badge/Status-Academic%20Project-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Information%20Security-purple?style=for-the-badge](https://img.shields.io/badge/Focus-Information%20Security-purple?style=for-the-badge)" /> \</p>
-
-## 📌 About the Repository
-
 Welcome to the **Cryptography Lab** repository!
 
 This repository contains the practical implementations, experiments, and assignments completed as part of the Cryptography Lab coursework.
@@ -207,16 +203,10 @@ After completing these practical assignments, the following learning outcomes ar
 
 ## 👨‍💻 Author
 
-**Deepankar Singh**
+**Deepankar Singh** & **Mahendar Jatavath**
 
-Computer Science Student
+3rd CSE Student at MNIT Jaipur.
 
 This repository is maintained for academic learning, practical implementation, and understanding of cryptographic algorithms.
 
 ---
-
-\<p align="center">
-&#x20; ⭐ If you find this repository useful, consider giving it a star!
-&#x20; \<br>\<br>
-&#x20; \<b>Learning Cryptography, One Algorithm at a Time. 🔐\</b>
-\</p>
